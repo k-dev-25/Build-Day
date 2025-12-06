@@ -1,0 +1,81 @@
+/* Styling in css improved by AI */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f7f9fc 0%, #e9efff 100%);
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 2.5rem;
+  width: min(90vw, 420px);
+  background: #ffffff;
+  border: 1px solid rgba(31, 41, 55, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06), 0 3px 6px rgba(0, 0, 0, 0.04);
+}
+
+button {
+  all: unset;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.25rem;
+  width: 100%;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 150ms ease,
+    background-color 150ms ease;
+}
+
+#enable {
+  background: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+}
+#enable:hover {
+  background: #1e4fd6;
+  transform: translateY(-1px);
+}
+#enable:active {
+  transform: translateY(0);
+}
+
+#send {
+  background: #10b981;
+  color: #ffffff;
+  box-shadow: 0 6px 14px rgba(16, 185, 129, 0.25);
+}
+#send:hover {
+  background: #0ea66f;
+  transform: translateY(-1px);
+}
+#send:active {
+  transform: translateY(0);
+}
+
+button h1 {
+  font-size: 1.05rem;
+  line-height: 1;
+  font-weight: 700;
+  margin: 0;
+}
